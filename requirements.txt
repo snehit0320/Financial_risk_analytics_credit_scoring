@@ -5,3 +5,4 @@ statsmodels
 scikit-learn
 seaborn
 streamlit
+altair==4.2.2
